@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_one"
+        android:icon="@drawable/sj"
+        android:title="@string/title_note"
+        android:enabled="true"
+        />
+    <item
+        android:id="@+id/menu_two"
+        android:icon="@drawable/sj"
+        android:title="@string/title_pic"
+        android:enabled="true"/>
+
+</menu>

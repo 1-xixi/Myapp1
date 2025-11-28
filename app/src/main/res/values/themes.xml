@@ -1,0 +1,52 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 第一步：定义蓝色系的颜色值（清新明快） -->
+    <color name="blue_50">#FFE3F2FD</color>    <!-- 最浅蓝（背景） -->
+    <color name="blue_100">#FFBBDEFB</color>   <!-- 浅蓝（次要背景） -->
+    <color name="blue_200">#FF90CAF9</color>   <!-- 中浅蓝（按压态） -->
+    <color name="blue_400">#FF42A5F5</color>   <!-- 中蓝（次要强调） -->
+    <color name="blue_500">#FF2196F3</color>   <!-- 主蓝（核心强调） -->
+    <color name="blue_700">#FF1976D2</color>   <!-- 深蓝（标题/图标） -->
+    <color name="blue_900">#FF0D47A1</color>   <!-- 最深蓝（文本） -->
+
+    <!-- 第二步：Base 主题配置（核心色系） -->
+    <style name="Base.Theme.Myapp1" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 1. 主色系（蓝色核心） -->
+        <item name="colorPrimary">@color/blue_500</item>          <!-- 主色（按钮、选中态） -->
+        <item name="colorPrimaryVariant">@color/blue_700</item>    <!-- 主色变体（状态栏、导航栏） -->
+        <item name="colorOnPrimary">@android:color/white</item>    <!-- 主色上的文字/图标（白色更清晰） -->
+
+        <!-- 2. 次色系（辅助蓝） -->
+        <item name="colorSecondary">@color/blue_200</item>         <!-- 次要色（卡片、控件） -->
+        <item name="colorSecondaryVariant">@color/blue_400</item>  <!-- 次要色变体（边框、分割线） -->
+        <item name="colorOnSecondary">@color/blue_900</item>       <!-- 次要色上的文字/图标（深蓝保证可读性） -->
+
+        <!-- 3. 背景色（蓝色基调） -->
+        <item name="android:windowBackground">@color/blue_50</item>    <!-- 页面背景（最浅蓝） -->
+        <item name="colorOnBackground">@color/blue_900</item>      <!-- 背景上的文字（最深蓝） -->
+
+        <!-- 4. 表面色（卡片/弹窗背景） -->
+        <item name="colorSurface">@color/blue_100</item>           <!-- 表面色（浅蓝） -->
+        <item name="colorOnSurface">@color/blue_900</item>         <!-- 表面上的文字 -->
+        <item name="colorSurfaceVariant">@color/blue_200</item>    <!-- 表面变体（卡片边框） -->
+
+        <!-- 5. 错误色（保留标准红，保证警示性） -->
+        <item name="colorError">@android:color/holo_red_dark</item>
+        <item name="colorOnError">@android:color/white</item>
+
+        <!-- 6. 强调色（可选：提升交互反馈） -->
+        <item name="colorTertiary">@color/blue_400</item>
+        <item name="colorOnTertiary">@android:color/white</item>
+
+        <!-- 7. 文字样式（适配蓝色背景，保证可读性） -->
+        <item name="android:textColorPrimary">@color/blue_900</item>    <!-- 主要文字 -->
+        <item name="android:textColorSecondary">@color/blue_700</item>  <!-- 次要文字 -->
+
+        <!-- 8. 导航栏/状态栏（可选） -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/blue_500</item>
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/blue_100</item>
+
+    </style>
+
+    <!-- 最终主题（继承Base） -->
+    <style name="Theme.Myapp1" parent="Base.Theme.Myapp1" />
+</resources>
